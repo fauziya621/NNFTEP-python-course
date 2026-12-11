@@ -35,16 +35,18 @@ while True:
         print("account not found, make sure you spell your username correctly")
         break
 
-    print()
-    choice = input("pick what you'd like to do from the options \n 1.Check balance \n 2.Deposit \n 3.withdraw \n 4.Exit ")
+    while True:
+        print()
+        print(f"welcome {username}")
+        choice = input("pick what you'd like to do from the options \n 1.Check balance \n 2.Deposit \n 3.withdraw \n 4.Exit ")
 
-    if choice == "4":
-        break
-    elif choice == "1":
-        current_account.check_balance()
-    elif choice == "2":
-        current_account.deposit(float(input("how much do you want to deposit")))
-    elif choice == "3":
-        current_account.withdraw(float((input("how much do you want to withdraw "))))
-    else:
-        print("invalid input, please pick a number from the menu")
+        if choice == "4":
+            break
+        elif choice == "1":
+            current_account.check_balance()
+        elif choice == "2":
+            current_account.deposit(float(input("how much do you want to deposit")))
+        elif choice == "3":
+            current_account.withdraw(float((input("how much do you want to withdraw "))))
+        else:
+            print("invalid input, please pick a number from the menu")
