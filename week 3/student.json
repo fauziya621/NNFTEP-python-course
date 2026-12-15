@@ -1,0 +1,10 @@
+{
+    "name": "Ada",
+    "age": 20,
+    "subjects": [
+        "English",
+        "Biology",
+        "Python"
+    ],
+    "passed": true
+}
