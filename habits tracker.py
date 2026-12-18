@@ -33,7 +33,7 @@ class HabitTracker():
         self.habit_db.append(new_habit)
         self.save()
 
-#prints all the habits in the database
+#prints all the habits in the database on CLI
     def display_habit(self):
         with open("habitsdatabase.json", "r") as file:
             habits_saved = json.load(file)
@@ -44,7 +44,7 @@ class HabitTracker():
             else:
                 print("===", h["habit"], " "*10, "unchecked")
 
-#marks date a habit was done
+#marks date a habit was done for CLI
     def habit_checks(self):
         today = date.today().isoformat()
         print(today)
