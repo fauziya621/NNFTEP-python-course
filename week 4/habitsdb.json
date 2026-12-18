@@ -1,0 +1,68 @@
+[
+ {
+  "habit": "exercise",
+  "description": "20 minutes",
+  "frequency": "daily",
+  "date started": "2026-12-18",
+  "completed days": []
+ },
+ {
+  "habit": "code",
+  "description": "write code for 25 minute",
+  "frequency": "daily",
+  "date started": "2026-12-18",
+  "completed days": [
+   "2026-12-18"
+  ]
+ },
+ {
+  "habit": "rest",
+  "description": "take a 20 minute nap",
+  "frequency": "daily",
+  "date started": "2026-12-18",
+  "completed days": [
+   "2026-12-18"
+  ]
+ },
+ {
+  "habit": "meditating",
+  "description": "1hour",
+  "frequency": "weekly",
+  "date started": "2026-12-18",
+  "completed days": [
+   "2026-12-18"
+  ]
+ },
+ {
+  "habit": "read",
+  "description": "20 pages ",
+  "frequency": "daily",
+  "date started": "2026-12-18",
+  "completed days": [
+   "2026-12-18"
+  ]
+ },
+ {
+  "habit": "play",
+  "description": "",
+  "frequency": "yearly",
+  "date started": "2026-12-18",
+  "completed days": [
+   "2026-12-18"
+  ]
+ },
+ {
+  "habit": "dance",
+  "description": "interpritive dancing",
+  "frequency": "monthly",
+  "date started": "2026-12-18",
+  "completed days": []
+ },
+ {
+  "habit": "journal",
+  "description": "write in my journal every night",
+  "frequency": "daily",
+  "date started": "2026-12-18",
+  "completed days": []
+ }
+]
