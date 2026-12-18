@@ -47,9 +47,7 @@
   "description": "",
   "frequency": "yearly",
   "date started": "2026-12-18",
-  "completed days": [
-   "2026-12-18"
-  ]
+  "completed days": []
  },
  {
   "habit": "dance",
@@ -63,6 +61,8 @@
   "description": "write in my journal every night",
   "frequency": "daily",
   "date started": "2026-12-18",
-  "completed days": []
+  "completed days": [
+   "2026-12-18"
+  ]
  }
 ]
