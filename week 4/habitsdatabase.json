@@ -1,22 +1,9 @@
 [
  {
-  "habit": "eat",
-  "description": "66",
-  "frequency": "99"
- },
- {
-  "habit": "run",
-  "description": "222",
-  "frequency": "33"
- },
- {
-  "habit": "code",
-  "description": "4444",
-  "frequency": "666"
- },
- {
-  "habit": "walk",
-  "description": "do od od",
-  "frequency": "2"
+  "habit": "exercise",
+  "description": "",
+  "frequency": "",
+  "date started": "2026-12-18",
+  "completed days": []
  }
 ]
