@@ -1,0 +1,16 @@
+3D/
+*.html
+DB_PATH
+assignment -1.ipynb
+Untitled-1.ipynb
+NNFTEP-python-course/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db   
+
